@@ -4,3 +4,4 @@ a{color:#8cc4ff}nav,footer{max-width:1080px;margin:0 auto;padding:16px 20px;disp
 footer{border-top:1px solid #2a303a;font-size:.88rem;color:#a4acb8;display:block}img{max-width:100%;height:auto;display:block;border-radius:10px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin:28px 0}.soon{font-weight:600;color:#ffd27a}
 video{width:100%;height:auto;display:block;border-radius:10px;margin:24px 0;background:#000}
+.studio{width:170px;margin:12px 0 16px}
